@@ -25,7 +25,7 @@
 ```bash
 # Clonez le dépôt GitHub
 git clone https://github.com/Yannis/Dataset_creator.git
-cd client_lourd
+cd votre/emplacement/Dataset_creator
 ```
 
 ### 2. Configuration de l'Environnement Virtuel
