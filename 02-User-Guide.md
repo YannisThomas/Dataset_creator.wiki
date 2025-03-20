@@ -6,7 +6,7 @@
 
 - Ouvrez un terminal
 - Activez votre environnement virtuel
-- Lancez `python votre/emplacement/Dataset_creator/main.py`
+- Lancez `python votre/emplacement/Dataset_creator/client_lourd/main.py`
 
 ### 2. Import de Données depuis Mapillary
 
