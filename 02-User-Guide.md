@@ -8,26 +8,66 @@
 - Activez votre environnement virtuel
 - Lancez `python votre/emplacement/Dataset_creator/client_lourd/main.py`
 
-### 2. Import de Données depuis Mapillary
+### 2. Fonctionnalités Disponibles
+Une fois l'application lancée, voici les principales fonctionnalités disponible et comment les utiliser : 
+
+#### Import de Données depuis Mapillary
+- Accédez au menu déroulant Fichier > Import > Depuis Mapillary
+- Sélectionnez une zone géographique dans la liste (avec un rayon de scan modifiable)
+- FAIRE ATTENTION au nombre d'images voulues (ceci pouvant impacter la durée de l'import)
+- Lancez la prévisualisation
+- Validez l'import en cliquant sur "importer", la création d'un dataset vous sera proposée, sélectionnez oui
+- Après l'importation, un résumé affiche le nombre d'images et d'annotations
+- Retour automatique à la fenêtre principale
+
+#### Annotation des Images
+- Sélectionnez une image à annoter dans la liste des images sur la gauche afin qu'elle s'affiche, ainsi que ses annotations, dans la fenêtre de visualisation au centre
+- Pour zoomer et dézoomer, utilisez la molette de la souris
+- Dans la partie droite de l'interface, la liste des annotations propre à l'image sélectionnée apparait, cliquez sur une pour modifier les classes ou la précision et ajouter/supprimer des annotations en cliquant sur le bouton éditer dans la partie droite
+- Dans la partie centrale, vous pouvez modifier la bounding box d'une annotation sélectionner dans la partie de droite en cliquant sur éditer dans la partie centrale, et glisser les arrêtes ou angles de l'annotation
+
+
+#### Export du Dataset
+- Accédez au menu d'export via le bouton Exporter en haut puis sélectionnez le format d'export du dataset (Seulement YOLO de fonctionnel pour l'instant)
+- Sélectionnez l'emplacement d'export du dataset
+- Une fenetre de confirmation d'export s'ouvrira
+- Vous pouvez quitter l'application, une sauvegarde vous sera proposée au préalable
+
+#### Ouverture d'un dataset pré-enregistrer via l'export
+- Accédez au menu déroulant Fichier > Ouvrir Dataset
+- Parcourez vos fichiers vers l'emplacement de l'export
+- Selectionner le fichier en .json portant le nom de l'import (Zone géographique et Rayon)
+
+### 3. Import de Données depuis Mapillary
 
 #### Étape 1 : Sélection de la Zone
-- Utilisez l'interface de sélection géographique
-- Spécifiez une bounding box
-  * Latitude minimale/maximale
-  * Longitude minimale/maximale
+
+Utilisez l'interface de sélection géographique
+
+Spécifiez une bounding box
+
+Latitude minimale/maximale
+
+Longitude minimale/maximale
 
 #### Étape 2 : Paramètres d'Import
-- Nombre maximal d'images
-- Filtres optionnels
-  * Type de panneaux
-  * Période de capture
+
+Nombre maximal d'images
+
+Filtres optionnels
+
+Type de panneaux
+
+Période de capture
 
 #### Étape 3 : Prévisualisation
-- Vérifiez les images importées
-- Examinez les annotations automatiques
-- Filtrez manuellement si nécessaire
 
-### 3. Annotation des Images
+Vérifiez les images importées
+
+Examinez les annotations automatiques
+
+Filtrez manuellement si nécessaire
+### 4. Annotation des Images
 
 #### Outils d'Annotation
 - Redimensionner les bounding boxes
