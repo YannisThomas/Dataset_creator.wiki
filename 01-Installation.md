@@ -72,6 +72,8 @@ Créez ou éditez `src/config/mapillary_config.json` :
 ## 🖱️ Première Utilisation
 
 ```bash
+# Se mettre dans le dossier contenant le coeur du projet : client_lourd
+cd client_lourd
 # Lancer l'application
 python main.py
 ```
