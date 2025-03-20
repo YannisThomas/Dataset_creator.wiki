@@ -73,7 +73,7 @@ Créez ou éditez `src/config/mapillary_config.json` :
 
 ```bash
 # Lancer l'application
-python src/main.py
+python main.py
 ```
 
 ## ⚠️ Résolution de Problèmes Courants
